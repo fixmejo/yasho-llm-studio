@@ -181,6 +181,7 @@ Released under the [MIT License](LICENSE).
 <div align="center">
 <br>
 <img src="assets/logo.png" width="36" alt=""><br>
-<sub><b>Powered by Fixmejo</b></sub>
+<sub><b>Powered by Fixmejo / Softwo</b></sub>
 </div>
+<img width="2969" height="857" alt="1000330614" src="https://github.com/user-attachments/assets/703cfd9b-9a7f-4fdd-b99f-c986c7d805d1" />
 
